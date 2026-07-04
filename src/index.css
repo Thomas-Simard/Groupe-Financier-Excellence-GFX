@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 218 80% 5%;
+    --foreground: 0 0% 98%;
+    --card: 218 60% 8%;
+    --card-foreground: 0 0% 98%;
+    --popover: 218 60% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 41 75% 55%;
+    --primary-foreground: 218 80% 5%;
+    --secondary: 218 40% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 218 30% 14%;
+    --muted-foreground: 218 15% 60%;
+    --accent: 41 75% 55%;
+    --accent-foreground: 218 80% 5%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 218 35% 18%;
+    --input: 218 35% 16%;
+    --ring: 41 75% 55%;
+    --chart-1: 41 75% 55%;
+    --chart-2: 218 50% 60%;
+    --chart-3: 160 50% 50%;
+    --chart-4: 280 50% 60%;
+    --chart-5: 340 60% 55%;
+    --radius: 0.75rem;
+    --font-heading: 'Inter', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-display: 'Inter', sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --sidebar-background: 218 70% 6%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 41 75% 55%;
+    --sidebar-primary-foreground: 218 80% 5%;
+    --sidebar-accent: 218 40% 12%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 218 35% 14%;
+    --sidebar-ring: 41 75% 55%;
+  }
+
+  .dark {
+    --background: 218 80% 5%;
+    --foreground: 0 0% 98%;
+    --card: 218 60% 8%;
+    --card-foreground: 0 0% 98%;
+    --popover: 218 60% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 41 75% 55%;
+    --primary-foreground: 218 80% 5%;
+    --secondary: 218 40% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 218 30% 14%;
+    --muted-foreground: 218 15% 60%;
+    --accent: 41 75% 55%;
+    --accent-foreground: 218 80% 5%;
+    --destructive: 0 62.8% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 218 35% 18%;
+    --input: 218 35% 16%;
+    --ring: 41 75% 55%;
+    --chart-1: 41 75% 55%;
+    --chart-2: 218 50% 60%;
+    --chart-3: 160 50% 50%;
+    --chart-4: 280 50% 60%;
+    --chart-5: 340 60% 55%;
+    --sidebar-background: 218 70% 6%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 41 75% 55%;
+    --sidebar-primary-foreground: 218 80% 5%;
+    --sidebar-accent: 218 40% 12%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 218 35% 14%;
+    --sidebar-ring: 41 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
